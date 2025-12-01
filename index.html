@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Landing Page Cripto - Layout Completo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        :root {
+          --primary-green: #30e0a9;
+          --background-dark: #070908;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "var(--primary-green)",
+              "background-light": "#f6f7f8",
+              "background-dark": "var(--background-dark)",
+              "surface-dark": "#101412"
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "1rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="font-display bg-background-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="flex flex-1 justify-center">
+<div class="layout-content-container flex flex-col max-w-[1100px] flex-1">
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-white/10 bg-background-dark/80 px-10 py-4 backdrop-blur-sm">
+<div class="flex items-center gap-4 text-white">
+<div class="size-6 text-primary">
+<svg fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.486 2 2 6.486 2 12s4.486 10 10 10 10-4.486 10-10S17.514 2 12 2Zm0 18c-4.411 0-8-3.589-8-8s3.589-8 8-8 8 3.589 8 8-3.589 8-8 8Z"></path><path d="m13.435 16.377 2.121-2.122-3.556-3.556 2.121-2.121-5.677-5.678v5.678h2.122l2.869 2.869-2.121 2.121 2.121 2.809z"></path></svg>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">CriptoPortal</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-white/80 hover:text-white transition-colors text-sm font-medium leading-normal" href="#sobre">Sobre</a>
+<a class="text-white/80 hover:text-white transition-colors text-sm font-medium leading-normal" href="#produtos">Produtos</a>
+<a class="text-white/80 hover:text-white transition-colors text-sm font-medium leading-normal" href="#publico">Para Quem é</a>
+<a class="text-white/80 hover:text-white transition-colors text-sm font-medium leading-normal" href="#faq">FAQ</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-6 bg-primary hover:bg-primary/90 transition-colors text-background-dark text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Quero começar</span>
+</button>
+</div>
+</header>
+<main class="w-full">
+<section class="py-20 md:py-32 px-4">
+<div class="@container">
+<div class="flex flex-col gap-10 items-center">
+<div class="flex flex-col gap-6 text-center max-w-3xl">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-6xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">
+                                            Invista em Criptomoedas com Tecnologia, Automação e Inteligência Artificial
+                                        </h1>
+<h2 class="text-white/70 text-base font-normal leading-normal @[480px]:text-lg @[480px]:font-normal @[480px]:leading-normal">
+                                            O portal que une renda passiva, robôs de investimento e educação em crypto para você operar com segurança, estratégia e escala — do Brasil para o mundo.
+                                        </h2>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-4">
+<button class="flex w-full sm:w-auto min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-8 bg-primary hover:bg-primary/90 transition-colors text-background-dark text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Quero começar a investir</span>
+</button>
+<button class="flex w-full sm:w-auto min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-8 bg-surface-dark border border-white/20 hover:bg-white/10 transition-colors text-white text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Conhecer os produtos</span>
+</button>
+</div>
+<p class="text-white/60 text-sm font-normal leading-normal text-center mt-2 max-w-lg">Tecnologia, estratégia e gestão de risco para potencializar seus resultados no mercado de criptomoedas.</p>
+<div class="w-full max-w-4xl mt-8 bg-center bg-no-repeat aspect-video bg-cover rounded-xl shadow-2xl shadow-primary/20" data-alt="Painel de controle de um robô de trading exibindo gráficos e métricas de desempenho" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAq9sZhfKmBidmQs0LtJc8cQgfuQxb7Gq-L3vWvV-M2xIHZHthihSQ3uglohS4VtstXMb-qWiqCco4EMFVtXz0aHNFnoAkES-Qyce8BbkXH5sONL9Llsnl1twEVsDGkzI8dQAAIWphR-gAwUN6IALbJt5iXmcZOTAGxu4XmsMqdXXqumdJ72MjMblp1MY3iN87o4UVbFUa9z3AIRL0yPkO67ljLpbdJpB0TONCfjqundAOvPLvFK7B2vK9hQWWHFw8q3cVK7GlWfR4C");'></div>
+</div>
+</div>
+</section>
+<section class="py-16 md:py-24 px-4" id="sobre">
+<div class="flex flex-col items-center gap-12 text-center">
+<div class="flex flex-col gap-4 text-center items-center">
+<h2 class="text-white text-3xl font-bold leading-tight @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em] max-w-3xl">
+                                        O maior ecossistema de criptoativos com foco em renda passiva e automação
+                                    </h2>
+<p class="text-white/70 text-base font-normal leading-normal max-w-3xl mt-2">
+                                        Nosso objetivo é ser o maior portal de cryptoativos focado em renda passiva do mundo. Combinamos inteligência artificial, robôs de investimento, conteúdo educativo e ferramentas profissionais para que qualquer pessoa possa investir em criptomoedas de forma mais estratégica.
+                                    </p>
+</div>
+</div>
+</section>
+<section class="py-16 md:py-24 px-4">
+<div class="flex flex-col items-center gap-12 text-center">
+<div class="flex flex-col gap-4 text-center items-center">
+<h2 class="text-white text-3xl font-bold leading-tight @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em] max-w-2xl">
+                                        Informação e cotações em tempo real, em um só lugar
+                                    </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-5xl mt-8">
+<div class="flex flex-col gap-4 rounded-xl border border-white/10 bg-surface-dark p-8 items-start text-left">
+<div class="flex items-center justify-center size-14 bg-primary/10 rounded-lg text-primary"><span class="material-symbols-outlined !text-3xl">article</span></div>
+<div class="flex flex-col gap-1 mt-2">
+<h3 class="text-white text-xl font-bold leading-tight">Blog com notícias de crypto</h3>
+<p class="text-white/60 text-base font-normal leading-normal">
+                                                Atualizações constantes sobre o mercado de criptomoedas, conteúdo para SEO, análises e comentários da equipe e IA.
+                                            </p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl border border-white/10 bg-surface-dark p-8 items-start text-left">
+<div class="flex items-center justify-center size-14 bg-primary/10 rounded-lg text-primary"><span class="material-symbols-outlined !text-3xl">show_chart</span></div>
+<div class="flex flex-col gap-1 mt-2">
+<h3 class="text-white text-xl font-bold leading-tight">Preços das principais criptomoedas</h3>
+<p class="text-white/60 text-base font-normal leading-normal">
+                                                Cotações em tempo quase real, gráficos e histórico, páginas individuais por ativo com preço atual, variação em 24h, volume, notícias relacionadas, atalhos para investir com robôs e sinais.
+                                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 md:py-24 px-4">
+<div class="flex flex-col items-center gap-6 text-center max-w-3xl mx-auto">
+<div class="flex items-center justify-center size-16 bg-primary/10 rounded-lg text-primary"><span class="material-symbols-outlined !text-4xl">smart_toy</span></div>
+<h2 class="text-white text-3xl font-bold leading-tight @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">
+                                    IA monitorando o mercado 24/7 por você
+                                </h2>
+<p class="text-white/70 text-base font-normal leading-normal mt-2">
+                                    Nossa infraestrutura utiliza modelos de inteligência artificial para acompanhar o mercado de criptomoedas 24 horas por dia, 7 dias por semana, identificando movimentos de volatilidade, oportunidades em mercados futuros, momentos de entrada e saída. As estratégias são traduzidas em sinais, relatórios e ajustes nos robôs.
+                                </p>
+</div>
+</section>
+<section class="py-16 md:py-24 px-4">
+<div class="flex flex-col items-center gap-6 text-center max-w-3xl mx-auto">
+<div class="flex items-center justify-center size-16 bg-primary/10 rounded-lg text-primary"><span class="material-symbols-outlined !text-4xl">school</span></div>
+<h2 class="text-white text-3xl font-bold leading-tight @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">
+                                        Aprenda a operar no mercado futuro usando robôs e estratégias profissionais
+                                    </h2>
+<p class="text-white/70 text-base font-normal leading-normal mt-2">
+                                        Você vai aprender a operar no mercado futuro de criptomoedas utilizando robôs de investimento configurados com apoio de inteligência artificial, sempre com foco em gestão de risco, preservação de capital, potencial de retornos consistentes e redução de decisões emocionais. Não vendemos promessas de lucro fácil: entregamos método, processo e ferramentas.
+                                    </p>
+</div>
+</section>
+<section class="py-16 md:py-24 px-4" id="produtos">
+<div class="flex flex-col items-center gap-12">
+<h2 class="text-white text-3xl md:text-5xl font-black leading-tight tracking-[-0.033em]">Nossos produtos e soluções</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 w-full max-w-6xl mt-8">
+<div class="flex flex-col gap-4 rounded-xl border border-white/10 bg-surface-dark p-6">
+<h3 class="font-bold text-white text-xl">Sinais de Crypto</h3>
+<p class="text-sm text-white/60">Sinais de entrada e saída com apoio de inteligência artificial.</p>
+<p class="text-white/80 mt-2 flex-grow">Receba sinais de entrada e saída em criptomoedas, com análise feita por modelos de IA e revisada pela nossa equipe.<br/><br/><strong>Destaques:</strong> Sinais em pares selecionados, regras claras, acesso via área logada e canais exclusivos.</p>
+</div>
+<div class="flex flex-col gap-4 rounded-xl border border-white/10 bg-surface-dark p-6">
+<h3 class="font-bold text-white text-xl">Cursos e Conteúdos Educacionais</h3>
+<p class="text-sm text-white/60">Formação global em cripto, em PT / EN / ES.</p>
+<p class="text-white/80 mt-2 flex-grow">Oferecemos produtos educacionais para diferentes níveis.<br/><br/><strong>Conteúdos:</strong> Curso “Como configurar o bot na sua corretora”, Guia “Como avaliar um robô de trade”, E-books, mini-cursos e conteúdos extras.</p>
+</div>
+<div class="flex flex-col gap-4 rounded-xl border border-white/10 bg-surface-dark p-6">
+<h3 class="font-bold text-white text-xl">Bot Automatizado de Investimentos</h3>
+<p class="text-sm text-white/60">Robôs conectados à sua corretora, com suporte especializado.</p>
+<p class="text-white/80 mt-2 flex-grow">Para quem deseja dar o próximo passo, oferecemos robôs automatizados que operam diretamente na sua conta de corretora.<br/><br/><strong>Como funciona:</strong> Criar conta em corretora compatível, conectar o robô, suporte na configuração inicial.<br/><strong>Benefícios:</strong> Execução automática, controle total dos fundos, acompanhamento em tempo real.<br/><strong>Aviso:</strong> O desempenho passado não garante resultados futuros. Toda operação em criptomoedas envolve risco.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 md:py-24 px-4" id="publico">
+<div class="flex flex-col items-center gap-12">
+<div class="text-center max-w-3xl">
+<h2 class="text-white text-3xl md:text-5xl font-black leading-tight tracking-[-0.033em]">Para quem é esse portal?</h2>
+</div>
+<div class="w-full max-w-3xl mt-8">
+<div class="flex flex-col rounded-xl border border-white/10 bg-surface-dark p-8">
+<ul class="space-y-4 text-white/80">
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-primary mt-1">check_circle</span>Pessoas que querem investir em criptomoedas com mais estratégia e menos emoção.</li>
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-primary mt-1">check_circle</span>Quem deseja automatizar com robôs e IA.</li>
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-primary mt-1">check_circle</span>Traders e investidores que querem aprender sobre mercado futuro e gestão de risco.</li>
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-primary mt-1">check_circle</span>Criadores de conteúdo e influenciadores.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 md:py-24 px-4" id="faq">
+<div class="flex flex-col items-center gap-12 text-center max-w-3xl mx-auto">
+<h2 class="text-white text-3xl md:text-5xl font-black leading-tight tracking-[-0.033em]">Comece hoje a estruturar sua jornada em cripto com tecnologia e inteligência</h2>
+<p class="text-white/70 text-base font-normal leading-normal mt-2">Você pode começar pelo nosso conteúdo gratuito, assinar nossos sinais, estudar com nossos cursos ou partir direto para os robôs automatizados — tudo dentro de um ecossistema que une dados, automação, educação e suporte especializado.</p>
+<div class="flex flex-col sm:flex-row items-center gap-4 mt-6">
+<button class="flex w-full sm:w-auto min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-8 bg-primary hover:bg-primary/90 transition-colors text-background-dark text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Ver planos e preços</span>
+</button>
+<button class="flex w-full sm:w-auto min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-8 bg-surface-dark border border-white/20 hover:bg-white/10 transition-colors text-white text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Falar com nossa equipe</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<footer class="px-10 py-8 border-t border-white/10">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-4">
+<div class="size-6 text-primary">
+<svg fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.486 2 2 6.486 2 12s4.486 10 10 10 10-4.486 10-10S17.514 2 12 2Zm0 18c-4.411 0-8-3.589-8-8s3.589-8 8-8 8 3.589 8 8-3.589 8-8 8Z"></path><path d="m13.435 16.377 2.121-2.122-3.556-3.556 2.121-2.121-5.677-5.678v5.678h2.122l2.869 2.869-2.121 2.121 2.121 2.809z"></path></svg>
+</div>
+<p class="text-white/60 text-sm">© 2024 CriptoPortal. Todos os Direitos Reservados.</p>
+</div>
+<div class="flex gap-4">
+<a class="text-white/60 hover:text-white text-sm" href="#">Termos de Serviço</a>
+<a class="text-white/60 hover:text-white text-sm" href="#">Política de Privacidade</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>
